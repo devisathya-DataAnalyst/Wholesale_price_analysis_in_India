@@ -55,7 +55,7 @@ The original project documentation reports that checks for missing values and ex
 
 ## Power BI Dashboard
 
-### Page 1 — Wholesale Price Overview
+### Dashboard 1 — Wholesale Price Overview
 
 - KPI cards: Total Records, Total Commodities, Average Price and Highest Model Price.
 - Year-wise Average Wholesale Price Trend — line chart.
@@ -63,31 +63,31 @@ The original project documentation reports that checks for missing values and ex
 - Average Price by Commodity — horizontal bar chart.
 - Average Maximum Price vs Average Minimum Price by Commodity — clustered column chart.
 
-![Page 1 — Wholesale Price Overview](images/dashboard_page1_overview.png)
+![Dashboard 1 — Wholesale Price Overview](images/dashboard_page1_overview.png)
 
-### Page 2 — Commodity Price Comparison
+### Dashboard 2 — Commodity Price Comparison
 
 - KPI cards: Average Max Price, Average Price Gap, Average Price Deviation % and Average Min Price.
 - Average Model Price vs Average Price by Commodity — clustered column chart.
 - Commodity-wise Price Summary table.
 - Year, Date and Commodity slicers.
 
-![Page 2 — Commodity Price Comparison](images/dashboard_page2_price_comparison.png)
+![Dashboard 2 — Commodity Price Comparison](images/dashboard_page2_price_comparison.png)
 
-### Page 3 — Price Difference & Commodity Ranking
+### Dashboard 3 — Price Difference & Commodity Ranking
 
 - Price Difference by Commodity — waterfall chart.
 - Average Price vs Average Model Price — gauge visual.
 - Top 5 Commodities by Average Price — horizontal bar chart.
 - Bottom 5 Commodities by Average Price — horizontal bar chart.
 
-![Page 3 — Price Difference and Commodity Ranking](images/dashboard_page3_rankings.png)
+![Dashboard 3 — Price Difference and Commodity Ranking](images/dashboard_page3_rankings.png)
 
 ## KPI Snapshot
 
 Values below are transcribed from the supplied dashboard screenshots.
 
-| Page | KPI | Displayed value |
+| Dashboard | KPI | Displayed value |
 |---|---|---:|
 | 1 | Total Records | 500 |
 | 1 | Total Commodities | 21 |
@@ -97,8 +97,6 @@ Values below are transcribed from the supplied dashboard screenshots.
 | 2 | Average Price Gap | 5.79K |
 | 2 | Average Price Deviation % | 0.02 |
 | 2 | Average Min Price | 4.72K |
-
-**Formatting note:** If the deviation measure returns a decimal ratio of `0.02`, format it as a percentage in Power BI to display `2.00%`. Confirm the measure definition before interpreting the value.
 
 ## Excel Analysis
 
@@ -123,7 +121,7 @@ These are descriptive observations from the supplied dataset and dashboard; they
 
 ## Conclusion
 
-This project demonstrates a descriptive analytics workflow using Excel and Power BI. It combines data preparation, spreadsheet-based analysis, DAX calculations and interactive reporting to compare wholesale price observations across commodities and dates. The dashboard provides a starting point for further commodity price monitoring and deeper analysis when additional market context becomes available.
+This project demonstrates a descriptive analytics workflow using Excel and Power BI. It combines data preparation, spreadsheet-based analysis, DAX calculations and interactive reporting to compare wholesale price observations across commodities and dates. The dashboard provides a starting point for further commodity price monitoring and deeper analysis.
 
 ---
 **Project:** Wholesale Prices in India  
