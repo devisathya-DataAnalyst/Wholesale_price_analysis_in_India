@@ -82,19 +82,6 @@ The original project documentation reports that checks for missing values and ex
 - Bottom 5 Commodities by Average Price — horizontal bar chart.
 
 ![Dashboard 3 — Price Difference and Commodity Ranking](images/dashboard_page3_rankings.png)
-## Power BI Dashboard
-
-### Page 1 – Wholesale Price Overview
-
-![Wholesale Price Overview](images/dashboard_page1_overview.png)
-
-### Page 2 – Commodity Price Comparison
-
-![Commodity Price Comparison](images/dashboard_page2_price_comparison.png)
-
-### Page 3 – Price Difference and Commodity Ranking
-
-![Price Difference and Commodity Ranking](images/dashboard_page3_rankings.png)
 
 ## KPI Snapshot
 
