@@ -38,7 +38,10 @@ The analysis is descriptive: it compares recorded values and identifies areas fo
 ## Tools & Technologies
 
 - **Microsoft Excel** — validation, formulas, PivotTables, conditional formatting and charts.
- 
+  
+  Excel Dashboard: <img width="978" height="578" alt="image" src="https://github.com/user-attachments/assets/acd454f7-76e3-4889-8429-edbf71dc3a30" />
+
+
 - **Power Query** — data import, field preparation and data types.
 - **Power BI** — data modelling, interactive dashboard visuals and slicers.
 - **DAX** — measures and calculations.
@@ -63,7 +66,7 @@ The original project documentation reports that checks for missing values and ex
 - Average Price by Commodity — horizontal bar chart.
 - Average Maximum Price vs Average Minimum Price by Commodity — clustered column chart.
 
-![Dashboard 1 — Wholesale Price Overview](images/dashboard_page1_overview.png)
+- Dashboard 1: <img width="1037" height="600" alt="image" src="https://github.com/user-attachments/assets/2114b396-d47b-4e48-812c-7c08c4be0d39" />
 
 ### Dashboard 2 — Commodity Price Comparison
 
@@ -72,7 +75,8 @@ The original project documentation reports that checks for missing values and ex
 - Commodity-wise Price Summary table.
 - Year, Date and Commodity slicers.
 
-![Dashboard 2 — Commodity Price Comparison](images/dashboard_page2_price_comparison.png)
+Dashboard 2: <img width="1030" height="603" alt="image" src="https://github.com/user-attachments/assets/b38ef8fa-1062-43ba-9372-aa501ef337bc" />
+
 
 ### Dashboard 3 — Price Difference & Commodity Ranking
 
@@ -81,7 +85,8 @@ The original project documentation reports that checks for missing values and ex
 - Top 5 Commodities by Average Price — horizontal bar chart.
 - Bottom 5 Commodities by Average Price — horizontal bar chart.
 
-![Dashboard 3 — Price Difference and Commodity Ranking](images/dashboard_page3_rankings.png)
+Dashboard 3: <img width="972" height="594" alt="image" src="https://github.com/user-attachments/assets/3662d271-a5e1-4473-b168-309ff93b9cf7" />
+
 
 ## KPI Snapshot
 
